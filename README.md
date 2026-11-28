@@ -117,3 +117,11 @@ The system also defaults to `FLAG_FOR_REVIEW` if an input is truncated or the mo
    - **Gradio UI:** `http://127.0.0.1:8000`
    - **FastAPI Docs:** `http://127.0.0.1:8000/docs`
    - **Health Check:** `http://127.0.0.1:8000/health`
+
+
+   ## Authors
+
+- **Ali Hassan Warsi** - 
+- **Roshaan Ahmed Khan** -
+- **Huzaifa Ahmed Khan** -
+
