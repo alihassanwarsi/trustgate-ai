@@ -1,0 +1,168 @@
+{
+  "base": {
+    "n": 116,
+    "accuracy": 0.49137931034482757,
+    "balanced_accuracy": 0.5077380952380952,
+    "precision": 0.6666666666666666,
+    "recall": 0.03333333333333333,
+    "f1": 0.06349206349206349,
+    "roc_auc": 0.7002976190476191,
+    "false_positive_rate": 0.017857142857142856,
+    "confusion_matrix": [
+      [
+        55,
+        1
+      ],
+      [
+        58,
+        2
+      ]
+    ],
+    "truncated": 0,
+    "invalid_generation_rate": null,
+    "decoding": "constrained two-label sequence scoring"
+  },
+  "lora": {
+    "n": 116,
+    "accuracy": 0.9827586206896551,
+    "balanced_accuracy": 0.9833333333333334,
+    "precision": 1.0,
+    "recall": 0.9666666666666667,
+    "f1": 0.9830508474576272,
+    "roc_auc": 1.0,
+    "false_positive_rate": 0.0,
+    "confusion_matrix": [
+      [
+        56,
+        0
+      ],
+      [
+        2,
+        58
+      ]
+    ],
+    "truncated": 0,
+    "invalid_generation_rate": null,
+    "decoding": "constrained two-label sequence scoring"
+  },
+  "gguf_q8_0": {
+    "n": 116,
+    "accuracy": 0.9827586206896551,
+    "balanced_accuracy": 0.9827380952380952,
+    "precision": 0.9833333333333333,
+    "recall": 0.9833333333333333,
+    "f1": 0.9833333333333333,
+    "roc_auc": null,
+    "false_positive_rate": 0.017857142857142856,
+    "confusion_matrix": [
+      [
+        55,
+        1
+      ],
+      [
+        1,
+        59
+      ]
+    ],
+    "truncated": 0,
+    "invalid_generation_rate": 0.0,
+    "decoding": "greedy GGUF generation (temp=0)",
+    "runtime": {
+      "engine": "llama-cpp-python (CPU)",
+      "file_size_mib": 506.47,
+      "load_seconds": 1.04,
+      "median_latency_ms": 796.55,
+      "p95_latency_ms": 3538.29,
+      "rss_mib": 3864.41,
+      "cpu_threads": 2
+    }
+  },
+  "gguf_q4_k_m": {
+    "n": 116,
+    "accuracy": 0.9913793103448276,
+    "balanced_accuracy": 0.9916666666666667,
+    "precision": 1.0,
+    "recall": 0.9833333333333333,
+    "f1": 0.9915966386554622,
+    "roc_auc": null,
+    "false_positive_rate": 0.0,
+    "confusion_matrix": [
+      [
+        56,
+        0
+      ],
+      [
+        1,
+        59
+      ]
+    ],
+    "truncated": 0,
+    "invalid_generation_rate": 0.0,
+    "decoding": "greedy GGUF generation (temp=0)",
+    "runtime": {
+      "engine": "llama-cpp-python (CPU)",
+      "file_size_mib": 379.38,
+      "load_seconds": 0.36,
+      "median_latency_ms": 709.42,
+      "p95_latency_ms": 2826.04,
+      "rss_mib": 3750.31,
+      "cpu_threads": 2
+    }
+  },
+  "paired": {
+    "base_to_lora": {
+      "accuracy_delta": 0.49137931034482757,
+      "ci_95": [
+        0.39473684210526316,
+        0.5826268115942028
+      ],
+      "replicates": 1000,
+      "groups": 114
+    },
+    "base_to_q8_0": {
+      "accuracy_delta": 0.49137931034482757,
+      "ci_95": [
+        0.39316239316239315,
+        0.5877192982456141
+      ],
+      "replicates": 1000,
+      "groups": 114
+    },
+    "base_to_q4_k_m": {
+      "accuracy_delta": 0.5,
+      "ci_95": [
+        0.40513082274652146,
+        0.5964949137549757
+      ],
+      "replicates": 1000,
+      "groups": 114
+    },
+    "lora_to_q8_0": {
+      "accuracy_delta": 0.0,
+      "ci_95": [
+        -0.02586206896551724,
+        0.025423728813559324
+      ],
+      "replicates": 1000,
+      "groups": 114
+    },
+    "lora_to_q4_k_m": {
+      "accuracy_delta": 0.008620689655172414,
+      "ci_95": [
+        0.0,
+        0.02631578947368421
+      ],
+      "replicates": 1000,
+      "groups": 114
+    }
+  },
+  "artifact_sizes_mib": {
+    "merged_fp16_gguf": 948.1,
+    "gguf_q8_0": 506.47,
+    "gguf_q4_k_m": 379.38,
+    "lora_adapter_dir": 48.75
+  },
+  "dataset_revision": "4f61ecb038e9c3fb77e21034b22511b523772cdd",
+  "base_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "split_sha256": "efcc845371bd314464768fe3ac932839c24c93282880c828acd40eeba74a8edc"
+}

@@ -14,3 +14,6 @@ models/*.gguf
 .ruff_cache/
 .DS_Store
 Thumbs.db
+
+adapter/
+*.safetensors

@@ -1,0 +1,49 @@
+{
+  "original_counts": {
+    "train": 546,
+    "test": 116
+  },
+  "exclusions": {
+    "train_near_test": 3
+  },
+  "near_threshold": 0.9,
+  "balance_mode": "oversample",
+  "unique_train_pool_n": 451,
+  "unique_train_pool_class_counts": {
+    "0": 283,
+    "1": 168
+  },
+  "splits": {
+    "train": {
+      "n": 566,
+      "unique_n": 451,
+      "class_counts": {
+        "0": 283,
+        "1": 283
+      },
+      "group_count": 442,
+      "truncated": 2
+    },
+    "validation": {
+      "n": 92,
+      "unique_n": 92,
+      "class_counts": {
+        "0": 57,
+        "1": 35
+      },
+      "group_count": 88,
+      "truncated": 0
+    },
+    "test": {
+      "n": 116,
+      "unique_n": 116,
+      "class_counts": {
+        "1": 60,
+        "0": 56
+      },
+      "group_count": 114,
+      "truncated": 0
+    }
+  },
+  "split_sha256": "efcc845371bd314464768fe3ac932839c24c93282880c828acd40eeba74a8edc"
+}

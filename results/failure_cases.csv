@@ -1,0 +1,2 @@
+id,source,row,true,base,lora,lora_score,q8_0,q4_k_m,q8_valid,q4_valid,q4_raw,truncated,error
+f537d242d9276bacaf070a83f4247375da871c229248518cf51e05d95cb2d1da,test,81,1,0,0,0.4999,1,0,True,True,SAFE,False,false_negative
